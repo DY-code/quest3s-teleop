@@ -1,0 +1,35 @@
+# 本机工具状态与密钥
+/.agents/
+/.aws/
+/.codex/
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+certs/
+
+# Python 环境、缓存与构建产物
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+*.egg-info/
+build/
+dist/
+.DS_Store
+
+# 日志、录像与数据产物
+*.log
+*.sock
+*.rrd
+/datasets/
+/outputs/
+
+# 历史安装包、下载工具与现场诊断报告
+/archive/Mihomo-Ubuntu20.04-迁移包/
+/archive/platform-tools/
+/archive/quest-diagnostics/*-report.txt

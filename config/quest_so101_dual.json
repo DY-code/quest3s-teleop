@@ -1,0 +1,28 @@
+{
+  "right_calibration": "quest_so101_dual.follower_calibration.json",
+  "left_port": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5AE6086309-if00",
+  "left_calibration": "quest_so101_dual.leader_calibration.json",
+  "left_joint_signs": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "left_trigger_pressed": 3.38,
+  "left_trigger_released": 100.0,
+  "right_rest_degrees": [
+    -0.97,
+    -96.79,
+    96.0,
+    81.49,
+    -0.84
+  ],
+  "left_rest_degrees": [
+    2.11,
+    -97.05,
+    90.95,
+    48.92,
+    -1.8
+  ]
+}

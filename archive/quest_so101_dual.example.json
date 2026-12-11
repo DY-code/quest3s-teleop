@@ -1,0 +1,10 @@
+{
+  "right_calibration": null,
+  "left_port": null,
+  "left_calibration": null,
+  "left_joint_signs": null,
+  "left_trigger_pressed": null,
+  "left_trigger_released": null,
+  "right_rest_degrees": null,
+  "left_rest_degrees": null
+}

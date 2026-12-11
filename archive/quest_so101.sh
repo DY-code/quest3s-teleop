@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /home/vkrobot/anaconda3/envs/lerobot_vk/bin/python -u /home/vkrobot/VR/vr-teleop-kit/examples/teleop_so101.py --port /dev/serial/by-id/usb-1a86_USB_Single_Serial_5AB0180732-if00 --id my_awesome_follower_arm --calibration-dir /home/vkrobot/.cache/huggingface/lerobot/calibration/robots/so_follower --hand right --rest-duration-s 6 --rest-gripper 10 --follow-on-release --gripper-soft-takeover --gripper-max-opening 60 --scale-translation 0.5 --scale-rotation 0.5 --max-motion-scale 0.5 --urdf-path /home/vkrobot/VR/SO-ARM100/Simulation/SO101/so101_new_calib.urdf "$@"
